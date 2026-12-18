@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:ff5a1f,45:1a1a22,100:0c0c10&height=230&section=header&text=anip.&fontSize=80&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=B%20E%20Y%20O%20N%20D%20%20T%20H%20E%20%20C%20O%20D%20E&descSize=12&descAlignY=64&descAlign=50"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:ff5a1f,45:1a1a22,100:0c0c10&height=230&section=header&text=fakturesa.&fontSize=80&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=BEYOND%20THE%20CODE&descSize=12&descAlignY=64&descAlign=50"/>
 
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=16&duration=3000&pause=1000&color=FF5A1F&center=true&vCenter=true&width=520&height=30&lines=Student+%26+Junior+Web+Developer;Frontend+Developer;Learning.+Building.+Improving."/>
 
@@ -30,7 +30,7 @@ I'm **Anif Fakturesa Ravael**, a student and junior web developer from Indonesia
 
 ```typescript
 // SPEC SHEET
-const Anip = {
+const fakturesa = {
     name: "Anif Fakturesa Ravael",
     location: "Indonesia",
     role: "Student & Junior Web Developer",
