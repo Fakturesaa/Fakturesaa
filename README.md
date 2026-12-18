@@ -1,6 +1,10 @@
 <!-- HEADER -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:ff5a1f,45:1a1a22,100:0c0c10&height=230&section=header&text=fakturesa.&fontSize=80&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=BEYOND%20THE%20CODE&descSize=12&descAlignY=64&descAlign=50"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=slice&color=0:ff5a1f,45:1a1a22,100:0c0c10&height=230&section=header&text=fakturesa.&fontSize=80&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=BEYOND%20THE%20CODE&descSize=12&descAlignY=64&descAlign=50">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=slice&color=0:ff5a1f,45:ffd9c7,100:ffffff&height=230&section=header&text=fakturesa.&fontSize=80&fontColor=0c0c10&fontAlign=50&fontAlignY=42&desc=BEYOND%20THE%20CODE&descSize=12&descAlignY=64&descAlign=50">
+    <img width="100%" alt="fakturesa." src="https://capsule-render.vercel.app/api?type=slice&color=0:ff5a1f,45:1a1a22,100:0c0c10&height=230&section=header&text=fakturesa.&fontSize=80&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=BEYOND%20THE%20CODE&descSize=12&descAlignY=64&descAlign=50">
+  </picture>
 
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=16&duration=3000&pause=1000&color=FF5A1F&center=true&vCenter=true&width=520&height=30&lines=Student+%26+Junior+Web+Developer;Frontend+Developer;Learning.+Building.+Improving."/>
 
@@ -30,7 +34,11 @@
 <div align="left">
   <a href="https://biodataa-fakturesa.vercel.app/" title="meow, buka portfolio"><img src="assets/cat.gif" width="70" alt="cat"/></a>
 </div>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:ffffff&height=2&section=header">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header">
+</picture>
 
 ## `[ 01 ]` DRIVER PROFILE
 
@@ -51,7 +59,11 @@ const fakturesa = {
 };
 ```
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffd166,100:0c0c10&height=2&section=header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:ffd166,100:0c0c10&height=2&section=header">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:f5b301,100:ffffff&height=2&section=header">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffd166,100:0c0c10&height=2&section=header">
+</picture>
 
 <!-- TECHNOLOGY -->
 
@@ -61,15 +73,27 @@ const fakturesa = {
   <tr>
     <td align="center" width="33%">
       <sub><b>GEAR 1 · FRONTEND</b></sub><br><br>
-      <img src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark&perline=5" title="Frontend stack"/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark&perline=5">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=light&perline=5">
+        <img alt="Frontend stack" title="Frontend stack" src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark&perline=5">
+      </picture>
     </td>
     <td align="center" width="33%">
       <sub><b>GEAR 2 · BACKEND & DATA</b></sub><br><br>
-      <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark&perline=3" title="Backend & database"/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark&perline=3">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=php,laravel,mysql&theme=light&perline=3">
+        <img alt="Backend & database" title="Backend & database" src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark&perline=3">
+      </picture>
     </td>
     <td align="center" width="33%">
       <sub><b>GEAR 3 · TOOLS</b></sub><br><br>
-      <img src="https://skillicons.dev/icons?i=threejs,blender,vite,git,github,vscode,figma&theme=dark&perline=4" title="Tools & environment"/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=threejs,blender,vite,git,github,vscode,figma&theme=dark&perline=4">
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=threejs,blender,vite,git,github,vscode,figma&theme=light&perline=4">
+        <img alt="Tools & environment" title="Tools & environment" src="https://skillicons.dev/icons?i=threejs,blender,vite,git,github,vscode,figma&theme=dark&perline=4">
+      </picture>
     </td>
   </tr>
 </table>
@@ -87,23 +111,43 @@ const fakturesa = {
 
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:ffffff&height=2&section=header">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header">
+</picture>
 
 ## `[ 03 ]` PIT BOARD / PROJECTS
 
 <div align="center">
   <a href="https://github.com/Fakturesaa/GameThreeJs" title="Buka repo GameThreeJs">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=GameThreeJs&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=GameThreeJs&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=GameThreeJs&bg_color=ffffff&title_color=e8590c&text_color=1f2328&icon_color=d97706&border_color=d0d7de&border_radius=0">
+      <img width="48%" alt="GameThreeJs" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=GameThreeJs&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0">
+    </picture>
   </a>
   <a href="https://github.com/Fakturesaa/Kasir-v2" title="Buka repo Kasir-v2">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Kasir-v2&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Kasir-v2&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Kasir-v2&bg_color=ffffff&title_color=e8590c&text_color=1f2328&icon_color=d97706&border_color=d0d7de&border_radius=0">
+      <img width="48%" alt="Kasir-v2" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Kasir-v2&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0">
+    </picture>
   </a>
   <br>
   <a href="https://github.com/Fakturesaa/Buku-tamu" title="Buka repo Buku-tamu">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Buku-tamu&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Buku-tamu&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Buku-tamu&bg_color=ffffff&title_color=e8590c&text_color=1f2328&icon_color=d97706&border_color=d0d7de&border_radius=0">
+      <img width="48%" alt="Buku-tamu" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Buku-tamu&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0">
+    </picture>
   </a>
   <a href="https://github.com/Fakturesaa/Inventaris-Barang" title="Buka repo Inventaris-Barang">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Inventaris-Barang&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Inventaris-Barang&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Inventaris-Barang&bg_color=ffffff&title_color=e8590c&text_color=1f2328&icon_color=d97706&border_color=d0d7de&border_radius=0">
+      <img width="48%" alt="Inventaris-Barang" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Inventaris-Barang&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0">
+    </picture>
   </a>
 </div>
 
@@ -121,25 +165,51 @@ Game drift 3D di browser dengan Three.js, Vite, dan TypeScript. Fokus saya saat 
 
 </details>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffd166,100:0c0c10&height=2&section=header"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:ffd166,100:0c0c10&height=2&section=header">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&color=0:f5b301,100:ffffff&height=2&section=header">
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffd166,100:0c0c10&height=2&section=header">
+</picture>
 
 ## `[ 04 ]` TELEMETRY
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fakturesaa&show_icons=true&custom_title=Race%20Stats&bg_color=0c0c10&title_color=ff5a1f&icon_color=ffd166&text_color=d4d4d8&ring_color=ff5a1f&border_color=2a2a33&border_radius=0"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fakturesaa&layout=donut&custom_title=Tyre%20Compound&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&border_color=2a2a33&border_radius=0&langs_count=6"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Fakturesaa&show_icons=true&custom_title=Race%20Stats&bg_color=0c0c10&title_color=ff5a1f&icon_color=ffd166&text_color=d4d4d8&ring_color=ff5a1f&border_color=2a2a33&border_radius=0">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Fakturesaa&show_icons=true&custom_title=Race%20Stats&bg_color=ffffff&title_color=e8590c&icon_color=d97706&text_color=1f2328&ring_color=e8590c&border_color=d0d7de&border_radius=0">
+    <img width="49%" alt="Race Stats" src="https://github-readme-stats.vercel.app/api?username=Fakturesaa&show_icons=true&custom_title=Race%20Stats&bg_color=0c0c10&title_color=ff5a1f&icon_color=ffd166&text_color=d4d4d8&ring_color=ff5a1f&border_color=2a2a33&border_radius=0">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Fakturesaa&layout=donut&custom_title=Tyre%20Compound&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&border_color=2a2a33&border_radius=0&langs_count=6">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Fakturesaa&layout=donut&custom_title=Tyre%20Compound&bg_color=ffffff&title_color=e8590c&text_color=1f2328&border_color=d0d7de&border_radius=0&langs_count=6">
+    <img width="40%" alt="Tyre Compound" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fakturesaa&layout=donut&custom_title=Tyre%20Compound&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&border_color=2a2a33&border_radius=0&langs_count=6">
+  </picture>
   <br><br>
-  <img width="70%" src="https://streak-stats.demolab.com?user=Fakturesaa&hide_border=false&border_radius=0&background=0C0C10&stroke=2A2A33&border=2A2A33&ring=FF5A1F&fire=FFD166&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5A1F&sideLabels=A1A1AA&dates=71717A"/>
-<a href="https://biodataa-fakturesa.vercel.app/" title="nyaa~ buka portfolio"><img width="100%" src="assets/cat-line.gif" alt="cat on the line"/></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Fakturesaa&hide_border=false&border_radius=0&background=0C0C10&stroke=2A2A33&border=2A2A33&ring=FF5A1F&fire=FFD166&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5A1F&sideLabels=A1A1AA&dates=71717A">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=Fakturesaa&hide_border=false&border_radius=0&background=FFFFFF&stroke=D0D7DE&border=D0D7DE&ring=E8590C&fire=D97706&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=E8590C&sideLabels=57606A&dates=6E7781">
+    <img width="70%" alt="Streak" src="https://streak-stats.demolab.com?user=Fakturesaa&hide_border=false&border_radius=0&background=0C0C10&stroke=2A2A33&border=2A2A33&ring=FF5A1F&fire=FFD166&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5A1F&sideLabels=A1A1AA&dates=71717A">
+  </picture>
+  <br><br>
+  <a href="https://biodataa-fakturesa.vercel.app/" title="nyaa~ buka portfolio">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/cat-line.gif">
+      <source media="(prefers-color-scheme: light)" srcset="assets/cat-line-light.gif">
+      <img width="100%" alt="cat on the line" src="assets/cat-line.gif">
+    </picture>
+  </a>
 </div>
-
 
 ## `[ 05 ]` LAP HISTORY
 
 <div align="center">
   <img width="160" src="assets/heart.gif" alt="love"/>
   <br><br>
-  <img width="100%" src="https://raw.githubusercontent.com/Fakturesaa/Fakturesaa/output/github-snake-dark.svg" alt="Snake Animation"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fakturesaa/Fakturesaa/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fakturesaa/Fakturesaa/output/github-snake.svg">
+    <img width="100%" alt="Snake Animation" src="https://raw.githubusercontent.com/Fakturesaa/Fakturesaa/output/github-snake-dark.svg">
+  </picture>
 </div>
 
 <br>
@@ -153,5 +223,9 @@ Game drift 3D di browser dengan Three.js, Vite, dan TypeScript. Fokus saya saat 
   <br>
   <sub>DESIGNED WITH CURIOSITY — POWERED BY CODE</sub>
   <br>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:0c0c10,55:1a1a22,100:ff5a1f&height=100&section=footer"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=slice&color=0:0c0c10,55:1a1a22,100:ff5a1f&height=100&section=footer">
+    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=slice&color=0:ffffff,55:ffd9c7,100:ff5a1f&height=100&section=footer">
+    <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=slice&color=0:0c0c10,55:1a1a22,100:ff5a1f&height=100&section=footer">
+  </picture>
 </div>
