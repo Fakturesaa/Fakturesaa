@@ -6,19 +6,29 @@
 
   <br><br>
 
-  <a href="https://github.com/Fakturesaa"><img src="https://img.shields.io/badge/GITHUB-0c0c10?style=flat-square&logo=github&logoColor=ff5a1f&labelColor=1a1a22&color=ff5a1f"/></a>
-  <a href="https://www.instagram.com/fakturesaa/"><img src="https://img.shields.io/badge/INSTAGRAM-0c0c10?style=flat-square&logo=instagram&logoColor=ffd166&labelColor=1a1a22&color=ffd166"/></a>
-  <a href="https://biodataa-fakturesa.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0c0c10?style=flat-square&logo=googlechrome&logoColor=ff5a1f&labelColor=1a1a22&color=ff5a1f"/></a>
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20FOR%20PROJECTS-0c0c10?style=flat-square&labelColor=1a1a22&color=4ade80"/>
+  <a href="https://github.com/Fakturesaa" title="Lihat semua repo saya"><img src="https://img.shields.io/badge/GITHUB-0c0c10?style=flat-square&logo=github&logoColor=ff5a1f&labelColor=1a1a22&color=ff5a1f" title="Lihat semua repo saya"/></a>
+  <a href="https://www.instagram.com/fakturesaa/" title="Ikuti di Instagram"><img src="https://img.shields.io/badge/INSTAGRAM-0c0c10?style=flat-square&logo=instagram&logoColor=ffd166&labelColor=1a1a22&color=ffd166" title="Ikuti di Instagram"/></a>
+  <a href="https://biodataa-fakturesa.vercel.app/" title="Buka portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-0c0c10?style=flat-square&logo=googlechrome&logoColor=ff5a1f&labelColor=1a1a22&color=ff5a1f" title="Buka portfolio"/></a>
+  <img src="https://img.shields.io/badge/STATUS-OPEN%20FOR%20PROJECTS-0c0c10?style=flat-square&labelColor=1a1a22&color=4ade80" title="Terbuka untuk project baru"/>
 
   <br><br>
-  <img src="https://komarev.com/ghpvc/?username=Fakturesaa&label=LAP+COUNT&color=ff5a1f&labelColor=1a1a22&style=flat-square"/>
+  <img src="https://komarev.com/ghpvc/?username=Fakturesaa&label=LAP+COUNT&color=ff5a1f&labelColor=1a1a22&style=flat-square" title="Jumlah kunjungan profil"/>
+
+  <br><br>
+
+  <sub>
+    <a href="#-01--driver-profile">PROFILE</a> ·
+    <a href="#-02--garage--toolkit">TOOLKIT</a> ·
+    <a href="#-03--pit-board--projects">PROJECTS</a> ·
+    <a href="#-04--telemetry">STATS</a> ·
+    <a href="#-05--lap-history">HISTORY</a>
+  </sub>
 </div>
 
 <br>
 
 <div align="left">
-  <img src="assets/cat.gif" width="70" alt="cat"/>
+  <a href="https://biodataa-fakturesa.vercel.app/" title="meow, buka portfolio"><img src="assets/cat.gif" width="70" alt="cat"/></a>
 </div>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header"/>
 
@@ -51,35 +61,48 @@ const fakturesa = {
   <tr>
     <td align="center" width="33%">
       <sub><b>GEAR 1 · FRONTEND</b></sub><br><br>
-      <img src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark&perline=5"/>
+      <img src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark&perline=5" title="Frontend stack"/>
     </td>
     <td align="center" width="33%">
       <sub><b>GEAR 2 · BACKEND & DATA</b></sub><br><br>
-      <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark&perline=3"/>
+      <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark&perline=3" title="Backend & database"/>
     </td>
     <td align="center" width="33%">
       <sub><b>GEAR 3 · TOOLS</b></sub><br><br>
-      <img src="https://skillicons.dev/icons?i=threejs,blender,vite,git,github,vscode,figma&theme=dark&perline=4"/>
+      <img src="https://skillicons.dev/icons?i=threejs,blender,vite,git,github,vscode,figma&theme=dark&perline=4" title="Tools & environment"/>
     </td>
   </tr>
 </table>
+
+<br>
+
+<details>
+<summary><b>GEAR CHECK · klik untuk lihat tools lengkap</b></summary>
+<br>
+
+**Frontend:** HTML · CSS · JavaScript · TypeScript · React · Vite
+**Backend & data:** PHP · Laravel · MySQL
+**3D & design:** Three.js · Blender · Figma
+**Workflow:** Git · GitHub · VS Code
+
+</details>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header"/>
 
 ## `[ 03 ]` PIT BOARD / PROJECTS
 
 <div align="center">
-  <a href="https://github.com/Fakturesaa/GameThreeJs">
+  <a href="https://github.com/Fakturesaa/GameThreeJs" title="Buka repo GameThreeJs">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=GameThreeJs&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
   </a>
-  <a href="https://github.com/Fakturesaa/Kasir-v2">
+  <a href="https://github.com/Fakturesaa/Kasir-v2" title="Buka repo Kasir-v2">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Kasir-v2&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
   </a>
   <br>
-  <a href="https://github.com/Fakturesaa/Buku-tamu">
+  <a href="https://github.com/Fakturesaa/Buku-tamu" title="Buka repo Buku-tamu">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Buku-tamu&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
   </a>
-  <a href="https://github.com/Fakturesaa/Inventaris-Barang">
+  <a href="https://github.com/Fakturesaa/Inventaris-Barang" title="Buka repo Inventaris-Barang">
     <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Inventaris-Barang&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
   </a>
 </div>
@@ -97,6 +120,9 @@ Game drift 3D di browser dengan Three.js, Vite, dan TypeScript. Fokus saya saat 
 -->
 
 </details>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffd166,100:0c0c10&height=2&section=header"/>
+
 ## `[ 04 ]` TELEMETRY
 
 <div align="center">
