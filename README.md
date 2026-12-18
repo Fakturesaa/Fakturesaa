@@ -31,16 +31,46 @@ const anip = {
 };
 ```
 
+<!-- TECHNOLOGY -->
+
 ## `02` — Digital Toolbox
 
 <div align="center">
-  <sub>FRONTEND DEVELOPMENT</sub><br><br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark"/><br><br>
-  <sub>CREATIVE DEVELOPMENT</sub><br><br>
-  <img src="https://skillicons.dev/icons?i=threejs,blender,vite&theme=dark"/><br><br>
-  <sub>TOOLS & ENVIRONMENT</sub><br><br>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark"/>
+
+<sub>FRONTEND DEVELOPMENT</sub>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark"/>
+
+<br><br>
+
+<sub>BACKEND & DATA</sub>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark"/>
+
+<br><br>
+
+<sub>CREATIVE DEVELOPMENT</sub>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=threejs,blender&theme=dark"/>
+
+<br><br>
+
+<sub>TOOLS & ENVIRONMENT</sub>
+
+<br><br>
+
+<img src="https://skillicons.dev/icons?i=vite,git,github,vscode,figma&theme=dark"/>
+
 </div>
+
+<br>
+
 
 ## `03` — Selected Works & Experiments
 
