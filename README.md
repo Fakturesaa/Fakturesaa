@@ -33,43 +33,28 @@ const anip = {
 
 <!-- TECHNOLOGY -->
 
+<!-- TECHNOLOGY -->
+
 ## `02` — Digital Toolbox
 
 <div align="center">
 
-<sub>FRONTEND DEVELOPMENT</sub>
+<p>
+  <sub>FRONTEND DEVELOPMENT</sub><br>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark"/>
+</p>
 
-<br><br>
+<p>
+  <sub>BACKEND & DATA</sub><br>
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark"/>
-
-<br><br>
-
-<sub>BACKEND & DATA</sub>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark"/>
-
-<br><br>
-
-<sub>CREATIVE DEVELOPMENT</sub>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=threejs,blender&theme=dark"/>
-
-<br><br>
-
-<sub>TOOLS & ENVIRONMENT</sub>
-
-<br><br>
-
-<img src="https://skillicons.dev/icons?i=vite,git,github,vscode,figma&theme=dark"/>
+<p>
+  <sub>TOOLS & ENVIRONMENT</sub><br>
+  <img src="https://skillicons.dev/icons?i=threejs,blender,vite,git,github,vscode,figma&theme=dark"/>
+</p>
 
 </div>
-
-<br>
 
 
 ## `03` — Selected Works & Experiments
