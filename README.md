@@ -137,7 +137,7 @@ Game drift 3D di browser dengan Three.js, Vite, dan TypeScript. Fokus saya saat 
 ## `[ 05 ]` LAP HISTORY
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Fakturesaa&bg_color=0c0c10&color=ff5a1f&line=ff5a1f&point=ffd166&area=true&area_color=ff5a1f&hide_border=true"/>
+  <img width="160" src="assets/heart.gif" alt="love"/>
   <br><br>
   <img width="100%" src="https://raw.githubusercontent.com/Fakturesaa/Fakturesaa/output/github-snake-dark.svg" alt="Snake Animation"/>
 </div>
