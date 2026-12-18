@@ -130,8 +130,9 @@ Game drift 3D di browser dengan Three.js, Vite, dan TypeScript. Fokus saya saat 
   <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fakturesaa&layout=donut&custom_title=Tyre%20Compound&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&border_color=2a2a33&border_radius=0&langs_count=6"/>
   <br><br>
   <img width="70%" src="https://streak-stats.demolab.com?user=Fakturesaa&hide_border=false&border_radius=0&background=0C0C10&stroke=2A2A33&border=2A2A33&ring=FF5A1F&fire=FFD166&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5A1F&sideLabels=A1A1AA&dates=71717A"/>
-  <br><br>
-  <img src="https://github-profile-trophy.vercel.app/?username=Fakturesaa&theme=onedark&no-frame=true&no-bg=true&column=6&margin-w=8"/>
+  <div align="left">
+  <a href="https://biodataa-fakturesa.vercel.app/" title="nyaa~ buka portfolio"><img src="assets/cat-girl.gif" width="90" alt="cat girl"/></a>
+</div>
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header"/>
