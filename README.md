@@ -1,25 +1,31 @@
 <!-- HEADER -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e63,100:0d1117&height=220&section=header&text=anip.&fontSize=85&fontColor=ffffff&fontAlignY=35&desc=B%20E%20Y%20O%20N%20D%20%20T%20H%20E%20%20C%20O%20D%20E&descSize=12&descAlignY=58&animation=fadeIn"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:ff5a1f,45:1a1a22,100:0c0c10&height=230&section=header&text=anip.&fontSize=80&fontColor=ffffff&fontAlign=50&fontAlignY=42&desc=B%20E%20Y%20O%20N%20D%20%20T%20H%20E%20%20C%20O%20D%20E&descSize=12&descAlignY=64&descAlign=50"/>
 
-  ### Anif Fakturesa Ravael
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=500&lines=Student+%26+Junior+Web+Developer;Frontend+Developer;Learning.+Building.+Improving."/>
-
-  <a href="https://github.com/Fakturesaa"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.instagram.com/fakturesaa/"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=7DD3FC"/></a>
-  <a href="https://biodataa-fakturesa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=7DD3FC"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=16&duration=3000&pause=1000&color=FF5A1F&center=true&vCenter=true&width=520&height=30&lines=Student+%26+Junior+Web+Developer;Frontend+Developer;Learning.+Building.+Improving."/>
 
   <br><br>
-  <img src="https://komarev.com/ghpvc/?username=Fakturesaa&label=PROFILE+SIGNAL&color=164e63&style=flat-square"/>
+
+  <a href="https://github.com/Fakturesaa"><img src="https://img.shields.io/badge/GITHUB-0c0c10?style=flat-square&logo=github&logoColor=ff5a1f&labelColor=1a1a22&color=ff5a1f"/></a>
+  <a href="https://www.instagram.com/fakturesaa/"><img src="https://img.shields.io/badge/INSTAGRAM-0c0c10?style=flat-square&logo=instagram&logoColor=ffd166&labelColor=1a1a22&color=ffd166"/></a>
+  <a href="https://biodataa-fakturesa.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0c0c10?style=flat-square&logo=googlechrome&logoColor=ff5a1f&labelColor=1a1a22&color=ff5a1f"/></a>
+
+  <br><br>
+  <img src="https://komarev.com/ghpvc/?username=Fakturesaa&label=LAP+COUNT&color=ff5a1f&labelColor=1a1a22&style=flat-square"/>
 </div>
 
-## `01` — The Human Behind the Code
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header"/>
+
+## `[ 01 ]` DRIVER PROFILE
 
 > Curiosity is my engine. Code is my medium.
 
 I'm **Anif Fakturesa Ravael**, a student and junior web developer from Indonesia. I enjoy turning ideas into clean, responsive, and user-friendly web experiences.
 
 ```typescript
+// SPEC SHEET
 const anip = {
     name: "Anif Fakturesa Ravael",
     location: "Indonesia",
@@ -31,47 +37,51 @@ const anip = {
 };
 ```
 
-<!-- TECHNOLOGY -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffd166,100:0c0c10&height=2&section=header"/>
 
 <!-- TECHNOLOGY -->
 
-## `02` — Digital Toolbox
+## `[ 02 ]` GARAGE / TOOLKIT
+
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <sub><b>GEAR 1 · FRONTEND</b></sub><br><br>
+      <img src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark&perline=5"/>
+    </td>
+    <td align="center" width="33%">
+      <sub><b>GEAR 2 · BACKEND & DATA</b></sub><br><br>
+      <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark&perline=3"/>
+    </td>
+    <td align="center" width="33%">
+      <sub><b>GEAR 3 · TOOLS</b></sub><br><br>
+      <img src="https://skillicons.dev/icons?i=threejs,blender,vite,git,github,vscode,figma&theme=dark&perline=4"/>
+    </td>
+  </tr>
+</table>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header"/>
+
+## `[ 03 ]` TELEMETRY
 
 <div align="center">
-
-<p>
-  <sub>FRONTEND DEVELOPMENT</sub><br>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark"/>
-</p>
-
-<p>
-  <sub>BACKEND & DATA</sub><br>
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark"/>
-</p>
-
-<p>
-  <sub>TOOLS & ENVIRONMENT</sub><br>
-  <img src="https://skillicons.dev/icons?i=threejs,blender,vite,git,github,vscode,figma&theme=dark"/>
-</p>
-
-</div>
-
-## `03` — Development Telemetry
-
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fakturesaa&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&ring_color=7dd3fc"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fakturesaa&layout=compact&hide_border=true&bg_color=0d1117&title_color=7dd3fc&text_color=c9d1d9"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fakturesaa&show_icons=true&custom_title=Race%20Stats&bg_color=0c0c10&title_color=ff5a1f&icon_color=ffd166&text_color=d4d4d8&ring_color=ff5a1f&border_color=2a2a33&border_radius=0"/>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fakturesaa&layout=donut&custom_title=Tyre%20Compound&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&border_color=2a2a33&border_radius=0&langs_count=6"/>
   <br><br>
-  <img width="70%" src="https://streak-stats.demolab.com?user=Fakturesaa&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7DD3FC&fire=7DD3FC&currStreakLabel=7DD3FC"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=Fakturesaa&hide_border=false&border_radius=0&background=0C0C10&stroke=2A2A33&border=2A2A33&ring=FF5A1F&fire=FFD166&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF5A1F&sideLabels=A1A1AA&dates=71717A"/>
 </div>
 
-## `04` — Contribution Signal
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffd166,100:0c0c10&height=2&section=header"/>
+
+## `[ 04 ]` LAP HISTORY
 
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/Fakturesaa/Fakturesaa/output/github-snake-dark.svg" alt="Snake Animation"/>
 </div>
 
 <!-- Snake animation: enable after generating SVG files in the output branch. -->
+
+<br>
 
 <div align="center">
   <sub>THE WORK IS NEVER REALLY FINISHED.</sub>
@@ -80,5 +90,5 @@ const anip = {
 
   <sub>DESIGNED WITH CURIOSITY — POWERED BY CODE</sub>
   <br>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e63,100:0d1117&height=100&section=footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=slice&color=0:0c0c10,55:1a1a22,100:ff5a1f&height=100&section=footer"/>
 </div>
