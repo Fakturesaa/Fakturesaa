@@ -17,6 +17,9 @@
 
 <br>
 
+<div align="left">
+  <img src="assets/cat.gif" width="70" alt="cat"/>
+</div>
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ff5a1f,100:0c0c10&height=2&section=header"/>
 
 ## `[ 01 ]` DRIVER PROFILE
