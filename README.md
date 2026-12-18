@@ -27,7 +27,7 @@ I'm **Anif Fakturesa Ravael**, a student and junior web developer from Indonesia
 
 ```typescript
 // SPEC SHEET
-const anip = {
+const Anip = {
     name: "Anif Fakturesa Ravael",
     location: "Indonesia",
     role: "Student & Junior Web Developer",
