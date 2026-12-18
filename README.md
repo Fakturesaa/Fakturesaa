@@ -1,70 +1,84 @@
+<!-- HEADER -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e63,100:0d1117&height=220&section=header&text=anip.&fontSize=85&fontColor=ffffff&fontAlignY=35&desc=B%20E%20Y%20O%20N%20D%20%20T%20H%20E%20%20C%20O%20D%20E&descSize=12&descAlignY=58&animation=fadeIn"/>
+
+  ### Anif Fakturesa Ravael
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=7DD3FC&center=true&vCenter=true&width=500&lines=Student+%26+Junior+Web+Developer;Frontend+Developer;Learning.+Building.+Improving."/>
+
+  <a href="https://github.com/Fakturesaa"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.instagram.com/fakturesaa/"><img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=7DD3FC"/></a>
+  <a href="https://biodataa-fakturesa.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=googlechrome&logoColor=7DD3FC"/></a>
+
+  <br><br>
+  <img src="https://komarev.com/ghpvc/?username=Fakturesaa&label=PROFILE+SIGNAL&color=164e63&style=flat-square"/>
+</div>
+
+## `01` — The Human Behind the Code
+
+> Curiosity is my engine. Code is my medium.
+
+I'm **Anif Fakturesa Ravael**, a student and junior web developer from Indonesia. I enjoy turning ideas into clean, responsive, and user-friendly web experiences.
+
+```typescript
+const anip = {
+    name: "Anif Fakturesa Ravael",
+    location: "Indonesia",
+    role: "Student & Junior Web Developer",
+    focus: "Frontend Development",
+    currentlyBuilding: "GameThreeJs",
+    availableForProjects: true,
+    philosophy: "Create. Learn. Repeat."
+};
+```
+
+<!-- TECHNOLOGY -->
+
+<!-- TECHNOLOGY -->
+
+## `02` — Digital Toolbox
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:164e63&height=90&section=header&text=anip.&fontSize=38&fontColor=e6edf3&fontAlign=8&fontAlignY=52"/>
+<p>
+  <sub>FRONTEND DEVELOPMENT</sub><br>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts&theme=dark"/>
+</p>
 
-**Anif Fakturesa Ravael** · Frontend developer, still a student · Indonesia
+<p>
+  <sub>BACKEND & DATA</sub><br>
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql&theme=dark"/>
+</p>
 
-<sub>I build interfaces that don't look like everyone else's.</sub>
-
-<a href="https://biodataa-fakturesa.vercel.app/">portfolio</a> ·
-<a href="https://github.com/Fakturesaa">github</a> ·
-<a href="https://www.instagram.com/fakturesaa/">instagram</a>
+<p>
+  <sub>TOOLS & ENVIRONMENT</sub><br>
+  <img src="https://skillicons.dev/icons?i=threejs,blender,vite,git,github,vscode,figma&theme=dark"/>
+</p>
 
 </div>
 
-<br>
-
-```text
-~/anip $ cat now.txt
-
-building   → a 3D drift game in the browser (Three.js + Vite + TypeScript)
-studying   → game feel: physics, camera, input latency
-sharpening → React + TS, and design that doesn't feel templated
-open to    → freelance & junior frontend roles
-```
-
-<br>
-
-## Selected work
-
-| Project | What it is | Stack |
-|---|---|---|
-| **Drift Game** *(in progress)* | 3D drift game in the style of FR Legends: car physics, drift scoring, UI | Three.js · TypeScript · Vite |
-| **Biodata Page** | Personal profile page with a custom, non-generic visual direction | React · TypeScript · CSS |
-| **Portfolio** | Single-file portfolio with filtering, dark mode, fully responsive | HTML · CSS · JS |
-| **Store Overview Dashboard** | Desktop e-commerce dashboard rebuilt from a UI reference | React · CSS |
-| **Penjelajah Waktu: Kronik Nusantara** | Educational game about Indonesian history (team of 3) | Construct 3 |
-
-<sub>→ Live demos and source: see pinned repositories.</sub>
-
-<br>
-
-## How I work
-
-- I start from a reference, then push it until it has its own identity.
-- I'd rather ship a small thing that feels right than a big thing that feels generic.
-- I write the boring parts (structure, naming, responsive behavior) properly, so the fun parts can be loud.
-
-<br>
-
-## Toolbox
-
-**Daily** — HTML · CSS · JavaScript · TypeScript · React · Vite · Git
-**Growing** — Three.js · Blender · Figma
-**Used before** — PHP · Laravel · MySQL
-
-<br>
+## `03` — Development Telemetry
 
 <div align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fakturesaa&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&ring_color=7dd3fc"/>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fakturesaa&layout=compact&hide_border=true&bg_color=0d1117&title_color=7dd3fc&text_color=c9d1d9"/>
+  <br><br>
+  <img width="70%" src="https://streak-stats.demolab.com?user=Fakturesaa&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7DD3FC&fire=7DD3FC&currStreakLabel=7DD3FC"/>
+</div>
 
-<a href="https://github.com/Fakturesaa">
-  <img width="52%" src="https://github-readme-stats.vercel.app/api?username=Fakturesaa&hide_title=true&hide_border=true&bg_color=0d1117&icon_color=22d3ee&text_color=9ca3af&show_icons=true"/>
-</a>
+## `04` — Contribution Signal
 
-<br><br>
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Fakturesaa/Fakturesaa/output/github-snake-dark.svg" alt="Snake Animation"/>
+</div>
 
-<sub>Create. Learn. Repeat.</sub>
+<!-- Snake animation: enable after generating SVG files in the output branch. -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:164e63,100:0d1117&height=50&section=footer"/>
+<div align="center">
+  <sub>THE WORK IS NEVER REALLY FINISHED.</sub>
 
+  ### Imagined. Built. Iterated.
+
+  <sub>DESIGNED WITH CURIOSITY — POWERED BY CODE</sub>
+  <br>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e63,100:0d1117&height=100&section=footer"/>
 </div>
