@@ -65,7 +65,7 @@ const anip = {
 ## `05` — Contribution Signal
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Fakturesaa&bg_color=0d1117&color=7dd3fc&line=7dd3fc&point=ffffff&area=true&hide_border=true&custom_title=Development%20Timeline"/>
+  <img width="100%" src="https://raw.githubusercontent.com/Fakturesaa/Fakturesaa/output/github-snake-dark.svg" alt="Snake Animation"/>
 </div>
 
 <!-- Snake animation: enable after generating SVG files in the output branch. -->
