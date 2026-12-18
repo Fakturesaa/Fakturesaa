@@ -56,19 +56,7 @@ const anip = {
 
 </div>
 
-
-## `03` — Selected Works & Experiments
-
-| Project | Description |
-| :--- | :--- |
-| **Inventory Application** | A web application for organizing inventory records and monitoring items. |
-| **Information Literacy Application** | A web project encouraging users to verify information before trusting or sharing it. |
-| **[Personal Portfolio](https://biodataa-fakturesa.vercel.app/)** | A single-page website showcasing my profile, skills, and projects. |
-| **GameThreeJs** | An interactive 3D driving experiment exploring drifting, vehicle physics, and real-time rendering. |
-
-[Explore my portfolio](https://biodataa-fakturesa.vercel.app/#proyek) · [Explore my GitHub](https://github.com/Fakturesaa?tab=repositories)
-
-## `04` — Development Telemetry
+## `03` — Development Telemetry
 
 <div align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Fakturesaa&show_icons=true&hide_border=true&bg_color=0d1117&title_color=7dd3fc&icon_color=7dd3fc&text_color=c9d1d9&ring_color=7dd3fc"/>
@@ -77,7 +65,7 @@ const anip = {
   <img width="70%" src="https://streak-stats.demolab.com?user=Fakturesaa&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7DD3FC&fire=7DD3FC&currStreakLabel=7DD3FC"/>
 </div>
 
-## `05` — Contribution Signal
+## `04` — Contribution Signal
 
 <div align="center">
   <img width="100%" src="https://raw.githubusercontent.com/Fakturesaa/Fakturesaa/output/github-snake-dark.svg" alt="Snake Animation"/>
