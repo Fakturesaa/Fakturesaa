@@ -66,37 +66,34 @@ const anip = {
 ## `[ 03 ]` PIT BOARD / PROJECTS
 
 <div align="center">
-  <a href="https://github.com/Fakturesaa/Inventaris-Barang">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Inventaris-Barang&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
+  <a href="https://github.com/Fakturesaa/GameThreeJs">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=GameThreeJs&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
   </a>
-  <a href="https://github.com/Fakturesaa/websitsekolahh">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=websitsekolahh&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
+  <a href="https://github.com/Fakturesaa/Kasir-v2">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Kasir-v2&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
   </a>
   <br>
-  <a href="https://github.com/Fakturesaa/sekolahh">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=sekolahh&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
+  <a href="https://github.com/Fakturesaa/Buku-tamu">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Buku-tamu&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
   </a>
-  <a href="https://github.com/Fakturesaa/ChestSorterMc">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=ChestSorterMc&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
+  <a href="https://github.com/Fakturesaa/Inventaris-Barang">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Fakturesaa&repo=Inventaris-Barang&bg_color=0c0c10&title_color=ff5a1f&text_color=d4d4d8&icon_color=ffd166&border_color=2a2a33&border_radius=0"/>
   </a>
 </div>
 
 <br>
 
 <details>
-<summary><b>PIT NOTES · currently building: 3D drift game</b></summary>
+<summary><b>PIT NOTES · currently building: GameThreeJs</b></summary>
 <br>
 
 Game drift 3D di browser dengan Three.js, Vite, dan TypeScript. Fokus saya saat ini: fisika mobil, kamera, dan rasa kontrol (game feel).
 
 <!-- Tambahkan GIF gameplay di sini:
-<img width="80%" src="assets/drift-demo.gif" alt="Drift game demo"/>
+<img width="80%" src="assets/drift-demo.gif" alt="GameThreeJs demo"/>
 -->
 
 </details>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:ffd166,100:0c0c10&height=2&section=header"/>
-
 ## `[ 04 ]` TELEMETRY
 
 <div align="center">
